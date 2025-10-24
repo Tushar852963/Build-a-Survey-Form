@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="styles.css">
+
+<head>
+<title> Build survey form</title>
+
+</head> 
+<body>
+<h1 id ="title">free code camp survey form</h1>
+<p id="description"> Thank you for taking the time to help us improve the platform </p>
+<form id="survey-form">
+<input id="name" type="text" placeholder="Name" value ="text"required/>
+<input id="email" type="email" placeholder="Email" value="email"required />
+<input id="number" type="number" min="0" max="10" placeholder="Number" value="number"required/>
+<label><input type="check box" name ="improve" value="frontend"/>Front-end projects</label>
+<label><input type="checkbox"name ="improve" value="backend"/>Back-end projects</label>
+<label><input type="checkbox" name="Data" value="Data visualization"> Data visualization</label>
+<label><input type="checkbox" name="challenges" value="Challenges"> Challenges</label>
+<label id="name-label">Name</label>
+<label id="email-label">Email<label/>
+<textarea></textarea>
+<input id="submit" type="submit"/>
+</form>
+<select id="dropdown">
+  <option value="opt1">Option 1</option> 
+  <option value="opt2">Option 2</option>
+</select>
+<p>Would you recommend freeCodeCamp?</p>
+<label><input type="radio" name="recommend" value="definitely"> Definitely</label>
+<label><input type="radio" name="recommend" value="maybe"> Maybe</label>
+<label><input type="radio" name="recommend" value="not-sure"> Not Sure</label>
+<label id="name-label">Name<label/>
+<label id="email-label">Email<label/>
+<label id="number-label">Number<label/></form>
+</body>
+</html>
